@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@soniox/client": "^2.1.0",
+    "@soniox/client": "^2.7.2",
     "@upstash/redis": "^1.38.0",
     "next": "^15.4.0",
     "react": "^19.0.0",
