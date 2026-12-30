@@ -409,7 +409,7 @@ export function useSonioxTranslation({
         });
         const source = new MicrophoneSource({ constraints: audioConstraints });
         const recording = client.realtime.record({
-          model: "stt-rt-v4",
+          model: "stt-rt-v6",
           language_hints: getPairLanguages(pair),
           enable_language_identification: true,
           enable_endpoint_detection: true,
